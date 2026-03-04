@@ -162,6 +162,86 @@ Controller42a740574ecbfbac32f8cc353fc32db9.form = Controller42a740574ecbfbac32f8
 /**
 * @see \Inertia\Controller::__invoke
 * @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+const Controllere5a69dffb39002d4d8b172731706e3e8 = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controllere5a69dffb39002d4d8b172731706e3e8.url(options),
+    method: 'get',
+})
+
+Controllere5a69dffb39002d4d8b172731706e3e8.definition = {
+    methods: ["get","head"],
+    url: '/tarefas',
+} satisfies RouteDefinition<["get","head"]>
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+Controllere5a69dffb39002d4d8b172731706e3e8.url = (options?: RouteQueryOptions) => {
+    return Controllere5a69dffb39002d4d8b172731706e3e8.definition.url + queryParams(options)
+}
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+Controllere5a69dffb39002d4d8b172731706e3e8.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: Controllere5a69dffb39002d4d8b172731706e3e8.url(options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+Controllere5a69dffb39002d4d8b172731706e3e8.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: Controllere5a69dffb39002d4d8b172731706e3e8.url(options),
+    method: 'head',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+const Controllere5a69dffb39002d4d8b172731706e3e8Form = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controllere5a69dffb39002d4d8b172731706e3e8.url(options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+Controllere5a69dffb39002d4d8b172731706e3e8Form.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controllere5a69dffb39002d4d8b172731706e3e8.url(options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+Controllere5a69dffb39002d4d8b172731706e3e8Form.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: Controllere5a69dffb39002d4d8b172731706e3e8.url({
+        [options?.mergeQuery ? 'mergeQuery' : 'query']: {
+            _method: 'HEAD',
+            ...(options?.query ?? options?.mergeQuery ?? {}),
+        }
+    }),
+    method: 'get',
+})
+
+Controllere5a69dffb39002d4d8b172731706e3e8.form = Controllere5a69dffb39002d4d8b172731706e3e8Form
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
 * @route '/settings/appearance'
 */
 const Controllere19ee86e9cf603ce1a59a1ec5d21dec5 = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -243,6 +323,7 @@ Controllere19ee86e9cf603ce1a59a1ec5d21dec5.form = Controllere19ee86e9cf603ce1a59
 const Controller = {
     '/': Controller980bb49ee7ae63891f1d891d2fbcf1c9,
     '/dashboard': Controller42a740574ecbfbac32f8cc353fc32db9,
+    '/tarefas': Controllere5a69dffb39002d4d8b172731706e3e8,
     '/settings/appearance': Controllere19ee86e9cf603ce1a59a1ec5d21dec5,
 }
 

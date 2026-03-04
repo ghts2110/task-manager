@@ -378,3 +378,84 @@ dashboardForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> =
 })
 
 dashboard.form = dashboardForm
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+export const tarefas = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: tarefas.url(options),
+    method: 'get',
+})
+
+tarefas.definition = {
+    methods: ["get","head"],
+    url: '/tarefas',
+} satisfies RouteDefinition<["get","head"]>
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+tarefas.url = (options?: RouteQueryOptions) => {
+    return tarefas.definition.url + queryParams(options)
+}
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+tarefas.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: tarefas.url(options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+tarefas.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: tarefas.url(options),
+    method: 'head',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+const tarefasForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: tarefas.url(options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+tarefasForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: tarefas.url(options),
+    method: 'get',
+})
+
+/**
+* @see \Inertia\Controller::__invoke
+* @see vendor/inertiajs/inertia-laravel/src/Controller.php:13
+* @route '/tarefas'
+*/
+tarefasForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+    action: tarefas.url({
+        [options?.mergeQuery ? 'mergeQuery' : 'query']: {
+            _method: 'HEAD',
+            ...(options?.query ?? options?.mergeQuery ?? {}),
+        }
+    }),
+    method: 'get',
+})
+
+tarefas.form = tarefasForm
